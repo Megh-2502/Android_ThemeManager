@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Custom attributes for ThemeLayout.
+
+        These attributes allow developers to configure theme behavior
+        directly in XML layouts. Each attribute controls specific
+        theme functionality.
+
+        How XML attributes work:
+        1. Define attributes in attrs.xml with name and format
+        2. Group them under <declare-styleable> with view name
+        3. Read them in custom view using obtainStyledAttributes()
+        4. Apply the values to configure behavior
+
+        Format types:
+        - boolean: true/false values
+        - color: Color values (#RRGGBB or @color/resource)
+        - integer: Numeric values
+        - reference: References to other resources
+        - enum: Predefined set of values
+    -->
+
+    <declare-styleable name="ThemeLayout">
+
+        <!-- Enable or disable dark mode support -->
+        <attr name="enableDarkMode" format="boolean" />
+
+        <!--
+            Set the theme mode.
+            Values:
+            - 0: Light mode
+            - 1: Dark mode
+            - 2: System default (follows device settings)
+        -->
+        <attr name="themeMode" format="integer" />
+
+        <!-- Alternative enum version of themeMode for better IDE support -->
+        <attr name="themeModeEnum" format="enum">
+            <enum name="light" value="0" />
+            <enum name="dark" value="1" />
+            <enum name="system" value="2" />
+        </attr>
+
+        <!-- Primary color for the theme -->
+        <attr name="primaryColor" format="color|reference" />
+
+        <!-- Secondary/accent color for the theme -->
+        <attr name="secondaryColor" format="color|reference" />
+
+        <!-- Background color for the layout -->
+        <attr name="backgroundColor" format="color|reference" />
+
+        <!-- Text color for primary text (headings, important text) -->
+        <attr name="textColorPrimary" format="color|reference" />
+
+        <!-- Text color for secondary text (body text, descriptions) -->
+        <attr name="textColorSecondary" format="color|reference" />
+
+        <!-- Enable smooth animations when theme changes -->
+        <attr name="themeAnimationEnabled" format="boolean" />
+
+        <!-- Custom status bar color -->
+        <attr name="statusBarColor" format="color|reference" />
+
+        <!-- Custom navigation bar color -->
+        <attr name="navigationBarColor" format="color|reference" />
+
+        <!--
+            Allow force dark mode.
+            When enabled, Android can automatically invert colors
+            in dark mode for better visibility.
+        -->
+        <attr name="forceDarkAllowed" format="boolean" />
+
+        <!--
+            Automatically apply theme on layout inflation.
+            If false, theme must be applied manually.
+        -->
+        <attr name="autoApplyTheme" format="boolean" />
+
+        <!-- Border color for themed borders -->
+        <attr name="borderColor" format="color|reference" />
+
+        <!-- Border width in dp -->
+        <attr name="borderWidth" format="dimension" />
+
+        <!-- Corner radius for rounded corners -->
+        <attr name="cornerRadius" format="dimension" />
+
+        <!-- Elevation for Material Design shadow -->
+        <attr name="themeElevation" format="dimension" />
+
+    </declare-styleable>
+
+    <!--
+        These color attributes can be referenced in themes
+        to create dynamic, theme-aware colors.
+    -->
+    <attr name="themeColorPrimary" format="color" />
+    <attr name="themeColorSecondary" format="color" />
+    <attr name="themeColorBackground" format="color" />
+    <attr name="themeColorSurface" format="color" />
+    <attr name="themeColorError" format="color" />
+    <attr name="themeColorOnPrimary" format="color" />
+    <attr name="themeColorOnSecondary" format="color" />
+    <attr name="themeColorOnBackground" format="color" />
+    <attr name="themeColorOnSurface" format="color" />
+    <attr name="themeColorOnError" format="color" />
+
+</resources>

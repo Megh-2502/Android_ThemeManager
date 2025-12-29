@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Theme definitions for LIGHT mode.
+
+        How Android themes work:
+        1. Themes are collections of style attributes
+        2. Activities apply themes via android:theme in manifest
+        3. Themes cascade: child themes inherit parent attributes
+        4. AppCompat themes provide backward compatibility
+
+        Theme hierarchy:
+        Theme.MaterialComponents.Light
+        └── Theme.ThemeManager.Light (our custom theme)
+            └── Your app's themes
+
+        Key attributes explained:
+        - colorPrimary: Main brand color (toolbar, FloatingActionButton)
+        - colorPrimaryVariant: Darker primary (status bar)
+        - colorSecondary: Accent color (highlights, FAB, switches)
+        - colorSecondaryVariant: Darker secondary
+        - colorBackground: Main background (behind content)
+        - colorSurface: Component backgrounds (cards, dialogs)
+        - colorError: Error states
+        - colorOn*: Text/icon colors on respective backgrounds
+
+        Material Design color system ensures proper contrast
+        and visual hierarchy throughout the app.
+    -->
+
+    <!-- Base theme for the library -->
+    <style name="Theme.ThemeManager.Light" parent="Theme.MaterialComponents.Light.DarkActionBar">
+
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/theme_primary</item>
+        <item name="colorPrimaryVariant">@color/theme_primary_variant</item>
+        <item name="colorOnPrimary">@color/theme_on_primary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/theme_secondary</item>
+        <item name="colorSecondaryVariant">@color/theme_secondary_variant</item>
+        <item name="colorOnSecondary">@color/theme_on_secondary</item>
+
+        <!-- Background and surface colors -->
+        <item name="android:colorBackground">@color/theme_background</item>
+        <item name="colorSurface">@color/theme_surface</item>
+        <item name="colorOnBackground">@color/theme_on_background</item>
+        <item name="colorOnSurface">@color/theme_on_surface</item>
+
+        <!-- Error color -->
+        <item name="colorError">@color/theme_error</item>
+        <item name="colorOnError">@color/theme_on_error</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/theme_status_bar</item>
+
+        <!-- Navigation bar color -->
+        <item name="android:navigationBarColor">@color/theme_navigation_bar</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/theme_background</item>
+
+        <!-- Text colors -->
+        <item name="android:textColorPrimary">@color/theme_text_primary</item>
+        <item name="android:textColorSecondary">@color/theme_text_secondary</item>
+        <item name="android:textColorHint">@color/theme_text_hint</item>
+
+        <!-- Action bar styling -->
+        <item name="actionBarStyle">@style/ThemeOverlay.ThemeManager.ActionBar</item>
+
+        <!-- Control colors -->
+        <item name="colorControlNormal">@color/theme_text_secondary</item>
+        <item name="colorControlActivated">@color/theme_primary</item>
+        <item name="colorControlHighlight">@color/theme_ripple</item>
+
+        <!-- Material Design attributes -->
+        <item name="elevationOverlayEnabled">true</item>
+        <item name="elevationOverlayColor">@color/theme_overlay_dark</item>
+
+    </style>
+
+    <!-- No action bar variant -->
+    <style name="Theme.ThemeManager.Light.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Action bar styling -->
+    <style name="ThemeOverlay.ThemeManager.ActionBar" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="colorControlNormal">@color/white</item>
+    </style>
+
+    <!-- Custom color attributes (referenced by app code) -->
+    <style name="ThemeManager.ColorAttributes">
+        <item name="themeColorPrimary">@color/theme_primary</item>
+        <item name="themeColorSecondary">@color/theme_secondary</item>
+        <item name="themeColorBackground">@color/theme_background</item>
+        <item name="themeColorSurface">@color/theme_surface</item>
+        <item name="themeColorError">@color/theme_error</item>
+        <item name="themeColorOnPrimary">@color/theme_on_primary</item>
+        <item name="themeColorOnSecondary">@color/theme_on_secondary</item>
+        <item name="themeColorOnBackground">@color/theme_on_background</item>
+        <item name="themeColorOnSurface">@color/theme_on_surface</item>
+        <item name="themeColorOnError">@color/theme_on_error</item>
+    </style>
+
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ThemeManager" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- You can add custom theme attributes here -->
+        <!-- For example: -->
+        <!-- <item name="colorPrimary">@color/my_primary_color</item> -->
+    </style>
+</resources>

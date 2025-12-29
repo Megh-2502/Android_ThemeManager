@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ext.theme_manager">
+
+    <!--
+        Library manifest file.
+
+        This manifest registers the ThemeInitializer ContentProvider,
+        which enables automatic initialization of the theme system.
+
+        The ContentProvider pattern for initialization:
+        1. Android creates ContentProviders before Application.onCreate()
+        2. ThemeInitializer.onCreate() runs automatically
+        3. Theme is applied before any Activity is shown
+        4. No manual setup required by app developers
+
+        The ${applicationId} placeholder:
+        - Gets replaced with the app's actual application ID at build time
+        - Ensures unique authority for each app using this library
+        - Prevents conflicts if multiple apps use the same library
+    -->
+
+    <application>
+
+        <!--
+            ThemeInitializer ContentProvider
+
+            This provider runs automatically when the app starts,
+            initializing the theme system before any UI is shown.
+
+            Attributes:
+            - name: The full class name of the ContentProvider
+            - authorities: Unique identifier (uses app's package name)
+            - exported: false (not accessible to other apps)
+            - enabled: true (always runs)
+            - initOrder: 100 (high priority, runs early)
+        -->
+        <provider
+            android:name=".core.ThemeInitializer"
+            android:authorities="${applicationId}.theme_initializer"
+            android:exported="false"
+            android:enabled="true"
+            android:initOrder="100" />
+
+    </application>
+
+</manifest>

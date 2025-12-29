@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Color definitions for DARK theme.
+
+        This file is automatically loaded when:
+        - ThemeMode is set to DARK, or
+        - ThemeMode is SYSTEM and device is in dark mode
+
+        Dark theme design principles:
+        1. Use dark surfaces (#121212 baseline)
+        2. Reduce white colors to prevent eye strain
+        3. Use elevation overlays for depth
+        4. Maintain sufficient contrast ratios (4.5:1 for text)
+        5. Desaturate colors slightly
+
+        Material Design dark theme elevation:
+        0dp = #121212
+        1dp = #1E1E1E
+        2dp = #222222
+        4dp = #272727
+        6dp = #2C2C2C
+        8dp = #2F2F2F
+    -->
+
+    <!-- Primary brand color - Slightly lighter for dark mode -->
+    <color name="theme_primary">#BB86FC</color>
+    <color name="theme_primary_variant">#3700B3</color>
+    <color name="theme_primary_light">#E1BEE7</color>
+    <color name="theme_primary_dark">#9C47FC</color>
+
+    <!-- Secondary/Accent color - Adjusted for dark backgrounds -->
+    <color name="theme_secondary">#03DAC6</color>
+    <color name="theme_secondary_variant">#03DAC6</color>
+    <color name="theme_secondary_light">#66FFF3</color>
+    <color name="theme_secondary_dark">#018786</color>
+
+    <!-- Background colors - Dark surfaces -->
+    <color name="theme_background">#121212</color>
+    <color name="theme_background_secondary">#1E1E1E</color>
+
+    <!-- Surface colors - Elevated dark surfaces -->
+    <color name="theme_surface">#121212</color>
+    <color name="theme_surface_variant">#1E1E1E</color>
+
+    <!-- Error color - Lighter for visibility -->
+    <color name="theme_error">#CF6679</color>
+    <color name="theme_error_light">#EF5350</color>
+
+    <!-- Text colors - High contrast on dark backgrounds -->
+    <color name="theme_text_primary">#FFFFFF</color>
+    <color name="theme_text_secondary">#B3B3B3</color>
+    <color name="theme_text_disabled">#707070</color>
+    <color name="theme_text_hint">#808080</color>
+
+    <!-- Text colors on colored backgrounds -->
+    <color name="theme_on_primary">#000000</color>
+    <color name="theme_on_secondary">#000000</color>
+    <color name="theme_on_background">#FFFFFF</color>
+    <color name="theme_on_surface">#FFFFFF</color>
+    <color name="theme_on_error">#000000</color>
+
+    <!-- Divider and border colors - Subtle on dark -->
+    <color name="theme_divider">#2C2C2C</color>
+    <color name="theme_border">#3D3D3D</color>
+
+    <!-- System bar colors -->
+    <color name="theme_status_bar">#000000</color>
+    <color name="theme_navigation_bar">#121212</color>
+
+    <!-- Additional semantic colors -->
+    <color name="theme_success">#81C784</color>
+    <color name="theme_warning">#FFB74D</color>
+    <color name="theme_info">#64B5F6</color>
+
+    <!-- Overlay colors (with transparency) -->
+    <color name="theme_overlay_light">#14FFFFFF</color> <!-- 8% white -->
+    <color name="theme_overlay_dark">#1EFFFFFF</color>  <!-- 12% white -->
+    <color name="theme_scrim">#99000000</color>         <!-- 60% black -->
+
+    <!-- Ripple effect color -->
+    <color name="theme_ripple">#33FFFFFF</color>        <!-- 20% white -->
+
+    <!-- Common colors (same in light and dark) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+</resources>
